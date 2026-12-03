@@ -1,0 +1,7 @@
+.private-reports/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+/input.csv
+/output.zip

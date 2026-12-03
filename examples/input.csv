@@ -1,0 +1,4 @@
+id,text,name
+001,https://example.com/growth-trial/item-1,Trial_Item_001
+002,https://example.com/growth-trial/item-2?batch=beta,Trial_Item_002
+003,https://example.com/growth-trial/item-3,Trial_Item_003
